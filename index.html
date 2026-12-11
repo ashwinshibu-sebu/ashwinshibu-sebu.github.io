@@ -201,7 +201,7 @@
           </li>
 
           <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Blog</button>
+            <a class="navbar-link" href="https://ashwinshibu-sebu.github.io/blog/">Blog</a>
           </li>
 
           <li class="navbar-item">
@@ -410,7 +410,7 @@
             <li class="timeline-item">
               <div class="timeline-header">
                 <h4 class="h4 timeline-item-title">MSc in Aerospace Engineering</h4>
-                <span class="timeline-date">2022 — Present</span>
+                <span class="timeline-date">Expected July 2027</span>
               </div>
 
               <p class="university-name">
@@ -425,7 +425,7 @@
             <li class="timeline-item">
               <div class="timeline-header">
                 <h4 class="h4 timeline-item-title">BSc in Engineering Sciences</h4>
-                <span class="timeline-date">2022</span>
+                <span class="timeline-date">June 2022</span>
               </div>
 
               <p class="university-name">
@@ -458,7 +458,7 @@
 
             <li class="timeline-item">
               <h4 class="h4 timeline-item-title">Research Intern · AlmaSat Lab</h4>
-              <span>November 2026 – Present</span>
+              <span>November 2026 – February 2027</span>
               <p class="timeline-text">University of Bologna, Forlì. Under Prof. Modenini’s supervision, I’m studying spiking neural networks for event-based spacecraft pose estimation. My current work focuses on deep learning fundamentals and the research literature.</p>
             </li>
             <li class="timeline-item">
@@ -598,81 +598,6 @@
             </li>
           </ul>
         </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #BLOG
-      -->
-
-      <article class="blog" data-page="blog">
-
-        <header>
-          <h2 class="h2 article-title">Blog</h2>
-        </header>
-
-        <ul class="story-grid" aria-label="Blog posts">
-          <li>
-            <button type="button" class="story-card" data-story="manufacturing-reader" aria-haspopup="dialog">
-              <img class="story-thumb" src="./assets/images/engineering/orbital-metal-printing.jpg" alt="" width="360" height="160" loading="lazy">
-              <span class="story-card-copy">
-                <span class="story-topic"><img src="./assets/images/engineering/deposition-icon.png" alt="" width="22" height="22">In-space manufacturing</span>
-                <span class="story-card-title">Would you trust a spare part printed in orbit?</span>
-              </span>
-            </button>
-          </li>
-          <li>
-            <button type="button" class="story-card" data-story="hydrogen-reader" aria-haspopup="dialog">
-              <img class="story-thumb" src="./assets/images/engineering/hydrogen-transport.jpg" alt="" width="360" height="160" loading="lazy">
-              <span class="story-card-copy">
-                <span class="story-topic"><span aria-hidden="true" class="hydrogen-symbol">H₂</span>Energy systems</span>
-                <span class="story-card-title">The challenges of hydrogen transport</span>
-              </span>
-            </button>
-          </li>
-        </ul>
-
-        <dialog class="story-reader" id="manufacturing-reader" aria-labelledby="manufacturing-title">
-          <form method="dialog" class="reader-controls"><button type="submit" class="reader-close" autofocus>Close article</button></form>
-          <div class="story-body">
-            <div class="story-heading">
-              <img src="./assets/images/engineering/deposition-icon.png" alt="" width="44" height="44">
-              <div>
-                <p class="story-topic">In-space manufacturing</p>
-                <h3 class="h3" id="manufacturing-title">Would you trust a spare part printed in orbit?</h3>
-              </div>
-            </div>
-            <p>Imagine a bracket breaks on a spacecraft months from Earth. A replacement might weigh only a few grams, yet the crew could wait months for delivery. If they could make it on board, the harder question would come after printing. How would they know it was safe to install?</p>
-            <p>In August 2024, ESA’s metal 3D printer produced a metal sample aboard the International Space Station. The team planned to bring the samples back to Earth for analysis. That detail matters for a crew far from home. They would need to make the same judgment with the inspection tools they carried.</p>
-            <h4 class="h4">What would the crew need to check?</h4>
-            <p>For a bracket, I’d start with its job. A loose fit in a cable guide might be easy to spot and correct. A hidden flaw near the bolt hole of a load-bearing bracket could be much harder to find. Both parts might look right as they come off the printer, yet each needs a different inspection before use.</p>
-            <p>That’s the trade-off I find interesting as a systems engineer. For one critical bracket, carrying a qualified spare might still be the simplest choice. A printer becomes more attractive when the same machine, feedstock and inspection equipment can cover a whole family of repairs.</p>
-            <p class="story-source">Source · European Space Agency, <cite>First metal part 3D printed in space</cite>, 6 September 2024.</p>
-          </div>
-        </dialog>
-
-        <dialog class="story-reader" id="hydrogen-reader" aria-labelledby="hydrogen-title">
-          <form method="dialog" class="reader-controls"><button type="submit" class="reader-close" autofocus>Close article</button></form>
-          <div class="story-body">
-            <div class="story-heading">
-              <div>
-                <p class="story-topic">Energy systems</p>
-                <h3 class="h3" id="hydrogen-title">The challenges of hydrogen transport</h3>
-              </div>
-            </div>
-            <p>A truck carrying hydrogen can run out of room long before it reaches its weight limit. At ordinary pressure, the gas takes up so much space that the first engineering decision is how to fit a useful delivery on board.</p>
-            <h4 class="h4">How much can one truck deliver?</h4>
-            <p>A tube trailer carries compressed gas in long pressure vessels. Compression saves space, but those vessels add weight. A liquid tanker can carry more hydrogen per trip. To get that advantage, the supplier must first cool the hydrogen to about −253 °C and keep it cold in transit. Even an insulated tank admits some heat, which causes some liquid to evaporate.</p>
-            <h4 class="h4">How often is the route used?</h4>
-            <p>Consider a depot that needs one delivery a week and a factory that draws hydrogen around the clock. Trucks can adjust to the depot’s orders. For the factory, a pipeline could avoid repeated trips, provided the steady demand justifies construction. The choice of pipe also matters because hydrogen can make some steels and welds more susceptible to cracking.</p>
-            <p>I’d compare the options per kilogram delivered to the user at the pressure and temperature they need. That puts compression, refrigeration, the number of journeys and the final handover into the same calculation.</p>
-            <p class="story-source">Sources · U.S. Department of Energy, <cite>Gaseous Hydrogen Delivery</cite>, <cite>Liquid Hydrogen Delivery</cite> and <cite>Hydrogen Pipelines</cite>.</p>
-          </div>
-        </dialog>
 
       </article>
 

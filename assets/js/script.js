@@ -93,11 +93,3 @@ for (let i = 0; i < navigationLinks.length; i++) {
 
   });
 }
-
-for (const button of document.querySelectorAll('[data-story]')) {
-  button.addEventListener('click', () => {
-    const reader = document.getElementById(button.dataset.story);
-    reader.showModal();
-    reader.scrollTop = 0;
-  });
-}
