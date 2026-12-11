@@ -1889,8 +1889,8 @@ textarea.form-input::-webkit-resizer { display: none; }
   padding: 0;
   font-size: 1.1em; /* adjust as you prefer */
   font-weight: bold; /* adjust as needed */
-  display: flex; /* ensures link doesn't break out to a new line */
-  align-items: center;
+  color: #fff;
+  text-transform: none;
 }
 
 .timeline-date {
@@ -1915,16 +1915,6 @@ textarea.form-input::-webkit-resizer { display: none; }
   color: var(--vegas-gold);
 }
 
-.degree-link {
-  color: #fff;
-  text-decoration: none;
-  font-weight: bold;
-}
-
-.degree-link:hover {
-  color: #fff;
-  text-decoration: underline;
-}
 
 
 
@@ -1947,6 +1937,9 @@ textarea.form-input::-webkit-resizer { display: none; }
   background: var(--eerie-black-1);
 }
 .work-card[hidden] { display: none; }
+.work-link { height: 100%; color: inherit; border-radius: inherit; }
+.work-card:hover, .work-card:focus-within { border-color: var(--vegas-gold); }
+.work-link:focus-visible { outline: 2px solid var(--orange-yellow-crayola); outline-offset: -3px; }
 .work-cover { display: block; width: 100%; height: auto; aspect-ratio: 1.94; object-fit: cover; }
 .work-copy { padding: 18px; }
 .work-copy > .h4, .capabilities dt, .language-levels dt { color: var(--white-2); font-weight: 500; }

@@ -56,6 +56,16 @@ for (let i = 0; i < formInputs.length; i++) {
 
 
 // page navigation variables
+// Project pages link back to the portfolio tab.
+function showLinkedPortfolio() {
+  if (window.location.hash === "#portfolio") {
+    const portfolioButton = Array.from(document.querySelectorAll("[data-nav-link]"))
+      .find(button => button.textContent.trim().toLowerCase() === "portfolio");
+    portfolioButton?.click();
+  }
+}
+window.addEventListener("DOMContentLoaded", showLinkedPortfolio);
+window.addEventListener("hashchange", showLinkedPortfolio);
 const navigationLinks = document.querySelectorAll("[data-nav-link]");
 const pages = document.querySelectorAll("[data-page]");
 
