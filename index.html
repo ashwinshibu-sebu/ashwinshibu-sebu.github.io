@@ -12,7 +12,6 @@
     gtag('config', 'G-5DL3G6M6EB');
   </script>
 
-  <link rel="stylesheet" href="css/style.css"> <!-- your file -->
 
 
   <meta name="description" content="Ashwin Shibu Sebu — aspiring aerospace engineer, with portfolio, projects, and contact info.">
@@ -60,7 +59,7 @@
       <div class="sidebar-info">
 
         <figure class="avatar-box">
-          <img src="./assets/images/my-avatar.png" alt="Richard hanrick" width="80">
+          <img src="./assets/images/my-avatar.png" alt="Ashwin Shibu Sebu" width="80">
         </figure>
 
         <div class="info-content">
@@ -146,9 +145,9 @@
         <ul class="social-list">
 
           <li class="social-item">
-            <a href="mailto:ashwinshibu21@gmail.com" class="social-link">
-              <ion-icon name="mail"></ion-icon>
-            </a>
+            <button type="button" class="social-link" data-open-contact aria-label="Open contact form" title="Open contact form">
+              <ion-icon name="mail" aria-hidden="true"></ion-icon>
+            </button>
           </li>
 
           <li class="social-item">
@@ -205,7 +204,7 @@
           </li>
 
           <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Contact</button>
+            <button class="navbar-link" data-nav-link id="contact-nav">Contact</button>
           </li>
 
         </ul>
@@ -275,7 +274,7 @@
 
               <div class="service-icon-box">
                 <img src="./assets/images/icon-sat.svg
-                " alt="design icon" width="40">
+                " alt="" width="40">
               </div>
 
               <div class="service-content-box">
@@ -291,7 +290,7 @@
             <li class="service-item">
 
               <div class="service-icon-box">
-                <img src="./assets/images/icon-cad.svg" alt="Web development icon" width="40">
+                <img src="./assets/images/icon-cad.svg" alt="" width="40">
               </div>
 
               <div class="service-content-box">
@@ -307,7 +306,7 @@
             <li class="service-item">
 
               <div class="service-icon-box">
-                <img src="./assets/images/icon-dev.svg" alt="mobile app icon" width="40">
+                <img src="./assets/images/icon-dev.svg" alt="" width="40">
               </div>
 
               <div class="service-content-box">
@@ -323,7 +322,7 @@
             <li class="service-item">
 
               <div class="service-icon-box">
-                <img src="./assets/images/icon-sys.svg" alt="camera icon" width="40">
+                <img src="./assets/images/icon-sys.svg" alt="" width="40">
               </div>
 
               <div class="service-content-box">
@@ -341,202 +340,38 @@
         </section>
 
 
-        <!--
-          - testimonials
-        -->
-
-        <section class="testimonials">
-
-          <h3 class="h3 testimonials-title">Featured Projects</h3>
-
-          <ul class="testimonials-list has-scrollbar">
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/avatar-1.png" alt="Daniel lewis" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Daniel lewis</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
-                    lot of experience
-                    and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                    consectetur adipiscing
-                    elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
-                  </p>
-                </div>
-
+        <section class="work-section" aria-labelledby="featured-title">
+          <h3 class="h3" id="featured-title">Featured Projects</h3>
+          <ul class="featured-grid">
+            <li class="work-card">
+              <img class="work-cover" src="./assets/images/engineering/deep-learning-lab.jpg" alt="" width="512" height="512" loading="lazy">
+              <div class="work-copy">
+                <p class="work-meta">AlmaSat Lab · Research internship in progress</p>
+                <h4 class="h4">Event-based spacecraft pose estimation</h4>
+                <p>Studying spiking neural networks for estimating a spacecraft’s relative position and orientation from event-camera data.</p>
               </div>
             </li>
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/avatar-2.png" alt="Jessica miller" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Jessica miller</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
-                    lot of experience
-                    and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                    consectetur adipiscing
-                    elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
-                  </p>
-                </div>
-
+            <li class="work-card">
+              <img class="work-cover" src="./assets/images/engineering/asteroid-mission.jpg" alt="" width="512" height="512" loading="lazy">
+              <div class="work-copy">
+                <p class="work-meta">University of Bologna · Coursework, 2024</p>
+                <h4 class="h4">Asteroid disintegration by spinning</h4>
+                <p>Calculating the spin rate needed to break up an asteroid and coordinating the spacecraft subsystems for the mission.</p>
               </div>
             </li>
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/avatar-3.png" alt="Emily evans" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Emily evans</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
-                    lot of experience
-                    and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                    consectetur adipiscing
-                    elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/avatar-4.png" alt="Henry william" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Henry william</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
-                    lot of experience
-                    and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                    consectetur adipiscing
-                    elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
           </ul>
-
         </section>
 
-
-        <!--
-          - testimonials modal
-        -->
-
-        <div class="modal-container" data-modal-container>
-
-          <div class="overlay" data-overlay></div>
-
-          <section class="testimonials-modal">
-
-            <button class="modal-close-btn" data-modal-close-btn>
-              <ion-icon name="close-outline"></ion-icon>
-            </button>
-
-            <div class="modal-img-wrapper">
-              <figure class="modal-avatar-box">
-                <img src="./assets/images/avatar-1.png" alt="Daniel lewis" width="80" data-modal-img>
-              </figure>
-
-              <img src="./assets/images/icon-quote.svg" alt="quote icon">
-            </div>
-
-            <div class="modal-content">
-
-              <h4 class="h3 modal-title" data-modal-title>Daniel lewis</h4>
-
-              <time datetime="2021-06-14">14 June, 2021</time>
-
-              <div data-modal-text>
-                <p>
-                  Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
-                  lot of experience
-                  and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                  consectetur adipiscing
-                  elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
-                </p>
-              </div>
-
-            </div>
-
-          </section>
-
-        </div>
-
-
-        <!--
-          - clients
-        -->
-
-        <section class="clients">
-
-          <h3 class="h3 clients-title">Key Skills</h3>
-
-          <ul class="clients-list has-scrollbar">
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/logo-1-color.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/logo-2-color.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/logo-3-color.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/logo-4-color.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/logo-5-color.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/logo-6-color.png" alt="client logo">
-              </a>
-            </li>
-
+        <section class="work-section" aria-labelledby="key-skills-title">
+          <h3 class="h3" id="key-skills-title">Key Skills</h3>
+          <ul class="skill-gallery">
+            <li><img src="./assets/images/engineering/simulation.jpg" alt="" width="512" height="512" loading="lazy"><span>MATLAB &amp; Simulink</span></li>
+            <li><img src="./assets/images/engineering/python.jpg" alt="" width="512" height="512" loading="lazy"><span>Python</span></li>
+            <li><img src="./assets/images/engineering/neural-networks.jpg" alt="" width="512" height="512" loading="lazy"><span>Deep learning</span></li>
+            <li><img src="./assets/images/engineering/spacecraft.jpg" alt="" width="512" height="512" loading="lazy"><span>Spacecraft systems</span></li>
+            <li><img src="./assets/images/engineering/numerics.jpg" alt="" width="512" height="512" loading="lazy"><span>Numerical methods</span></li>
+            <li><img src="./assets/images/engineering/testing.jpg" alt="" width="512" height="512" loading="lazy"><span>Experimental testing</span></li>
           </ul>
-
         </section>
 
       </article>
@@ -626,111 +461,44 @@
           <ol class="timeline-list">
 
             <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Creative director</h4>
-
-              <span>2015 — Present</span>
-
-              <p class="timeline-text">
-                Nemo enim ipsam voluptatem blanditiis praesentium voluptum delenit atque corrupti, quos dolores et qvuas
-                molestias
-                exceptur.
-              </p>
-
+              <h4 class="h4 timeline-item-title">Research Intern · AlmaSat Lab</h4>
+              <span>November 2026 – Present</span>
+              <p class="timeline-text">University of Bologna, Forlì. Under Prof. Modenini’s supervision, I’m studying spiking neural networks for event-based spacecraft pose estimation. My current work focuses on deep learning fundamentals and the research literature.</p>
             </li>
-
             <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Art director</h4>
-
-              <span>2013 — 2015</span>
-
-              <p class="timeline-text">
-                Nemo enims ipsam voluptatem, blanditiis praesentium voluptum delenit atque corrupti, quos dolores et
-                quas molestias
-                exceptur.
-              </p>
-
+              <h4 class="h4 timeline-item-title">Design and Communication Working Group · EUROAVIA</h4>
+              <span>October 2022 – June 2024</span>
+              <p class="timeline-text">I worked with the Forlì–Bologna student team to design posters, banners and promotional materials for the association’s events.</p>
             </li>
-
             <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Web designer</h4>
-
-              <span>2010 — 2013</span>
-
-              <p class="timeline-text">
-                Nemo enims ipsam voluptatem, blanditiis praesentium voluptum delenit atque corrupti, quos dolores et
-                quas molestias
-                exceptur.
-              </p>
-
+              <h4 class="h4 timeline-item-title">Freelance design and custom builds</h4>
+              <span>Facebook Marketplace · Forlì, Italy</span>
+              <p class="timeline-text">I designed 3D-printed parts in CATIA, prepared prints in Cura, and built custom PCs and keyboards. I handled customer requests, assembly and delivery.</p>
             </li>
-
           </ol>
-
         </section>
 
-        <section class="skill">
+        <section class="work-section" aria-labelledby="capabilities-title">
+          <h3 class="h3" id="capabilities-title">My Skills</h3>
+          <dl class="capabilities">
+            <div><dt>MATLAB &amp; Simulink</dt><dd>I write MATLAB code for numerical analysis and use Simulink to model atmospheric flight dynamics in coursework.</dd></div>
+            <div><dt>Python</dt><dd>I turn university project data into plots that make trends easier to interpret. I’m building on that experience for my internship.</dd></div>
+            <div><dt>Deep learning</dt><dd>I’m learning how spiking neural networks process event-camera data. My internship plan includes model training in PyTorch and quantitative evaluation.</dd></div>
+            <div><dt>Spacecraft systems</dt><dd>I connect subsystem choices to mission requirements. In the asteroid study, I coordinated payload, power, thermal and onboard system decisions.</dd></div>
+            <div><dt>Numerical methods</dt><dd>I run parametric calculations and interpret the results. For the asteroid mission, I used a spreadsheet to calculate the critical spin rate.</dd></div>
+            <div><dt>Experimental testing</dt><dd>I prepare specimens, run compression tests and compare measurements across material configurations. I used this process in my bachelor’s thesis.</dd></div>
+            <div><dt>CAD &amp; additive manufacturing</dt><dd>I design parts and assemblies in CATIA and prepare FDM prints in Cura for custom builds.</dd></div>
+            <div><dt>Technical communication</dt><dd>I use LaTeX for engineering reports, Excel for calculations and PowerPoint to present project results.</dd></div>
+          </dl>
+        </section>
 
-          <h3 class="h3 skills-title">My skills</h3>
-
-          <ul class="skills-list content-card">
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Web design</h5>
-                <data value="80">80%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 80%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Graphic design</h5>
-                <data value="70">70%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 70%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Branding</h5>
-                <data value="90">90%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 90%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">WordPress</h5>
-                <data value="50">50%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 50%;"></div>
-              </div>
-
-            </li>
-
-          </ul>
-
+        <section class="work-section" aria-labelledby="languages-title">
+          <h3 class="h3" id="languages-title">Languages</h3>
+          <dl class="language-levels">
+            <div><dt>English</dt><dd>C1 · Advanced</dd></div>
+            <div><dt>German</dt><dd>A1 · Beginner</dd></div>
+            <div><dt>Italian</dt><dd>A2 · Elementary</dd></div>
+          </dl>
         </section>
 
       </article>
@@ -749,228 +517,88 @@
           <h2 class="h2 article-title">Portfolio</h2>
         </header>
 
-        <section class="projects">
-
-          <ul class="filter-list">
-
-            <li class="filter-item">
-              <button class="active" data-filter-btn>All</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Featured</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Catia</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Academic</button>
-            </li>
-
-          </ul>
-
-          <div class="filter-select-box">
-
-            <button class="filter-select" data-select>
-
-              <div class="select-value" data-selecct-value>Select category</div>
-
-              <div class="select-icon">
-                <ion-icon name="chevron-down"></ion-icon>
-              </div>
-
-            </button>
-
-            <ul class="select-list">
-
-              <li class="select-item">
-                <button data-select-item>All</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Web design</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Applications</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Web development</button>
-              </li>
-
-            </ul>
-
+        <section class="projects" aria-label="Engineering projects">
+          <div class="topic-filters" role="group" aria-label="Filter projects by topic">
+            <button type="button" data-topic="All" aria-pressed="true">All</button>
+            <button type="button" data-topic="Space Systems" aria-pressed="false">Space Systems</button>
+            <button type="button" data-topic="Machine Learning" aria-pressed="false">Machine Learning</button>
+            <button type="button" data-topic="Deep Learning" aria-pressed="false">Deep Learning</button>
+            <button type="button" data-topic="Python" aria-pressed="false">Python</button>
+            <button type="button" data-topic="Mission Design" aria-pressed="false">Mission Design</button>
+            <button type="button" data-topic="Numerical Methods" aria-pressed="false">Numerical Methods</button>
+            <button type="button" data-topic="Simulation" aria-pressed="false">Simulation</button>
+            <button type="button" data-topic="MATLAB" aria-pressed="false">MATLAB</button>
+            <button type="button" data-topic="Aircraft Design" aria-pressed="false">Aircraft Design</button>
+            <button type="button" data-topic="Systems Engineering" aria-pressed="false">Systems Engineering</button>
+            <button type="button" data-topic="Experimental Testing" aria-pressed="false">Experimental Testing</button>
+            <button type="button" data-topic="Analysis" aria-pressed="false">Analysis</button>
+            <button type="button" data-topic="Engineering Design" aria-pressed="false">Engineering Design</button>
           </div>
-
-          <ul class="project-list">
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-1.jpg" alt="finance" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Finance</h3>
-
-                <p class="project-category">Web development</p>
-
-              </a>
+          <ul class="engineering-grid">
+            <li class="work-card" data-topics="Space Systems|Machine Learning|Deep Learning|Python">
+              <img class="work-cover" src="./assets/images/engineering/deep-learning-lab.jpg" alt="" width="512" height="512" loading="lazy">
+              <div class="work-copy">
+                <p class="work-meta">AlmaSat Lab · Research internship in progress</p>
+                <h3 class="h4">Event-based spacecraft pose estimation</h3>
+                <p>I’m studying how spiking neural networks can estimate a spacecraft’s position and orientation from changes recorded by an event camera. The internship plan includes training and evaluating models in Python.</p>
+                <ul class="topic-tags" aria-label="Topics"><li>Space Systems</li><li>Machine Learning</li><li>Deep Learning</li><li>Python</li></ul>
+              </div>
             </li>
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-2.png" alt="orizon" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Orizon</h3>
-
-                <p class="project-category">Web development</p>
-
-              </a>
+            <li class="work-card" data-topics="Space Systems|Mission Design|Numerical Methods">
+              <img class="work-cover" src="./assets/images/engineering/asteroid-mission.jpg" alt="" width="512" height="512" loading="lazy">
+              <div class="work-copy">
+                <p class="work-meta">University of Bologna · Coursework, 2024</p>
+                <h3 class="h4">Asteroid disintegration by spinning</h3>
+                <p>I modelled the asteroid’s rotational dynamics in a spreadsheet, calculated its critical spin rate, and designed thrust vectors. I also coordinated choices across the payload, power, thermal and onboard systems.</p>
+                <ul class="topic-tags" aria-label="Topics"><li>Space Systems</li><li>Mission Design</li><li>Numerical Methods</li></ul>
+              </div>
             </li>
-
-            <li class="project-item  active" data-filter-item data-category="web design">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-3.jpg" alt="fundo" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Fundo</h3>
-
-                <p class="project-category">Web design</p>
-
-              </a>
+            <li class="work-card" data-topics="Simulation|MATLAB|Numerical Methods">
+              <img class="work-cover" src="./assets/images/engineering/simulation.jpg" alt="" width="512" height="512" loading="lazy">
+              <div class="work-copy">
+                <p class="work-meta">University of Bologna · Flight dynamics coursework</p>
+                <h3 class="h4">Aircraft dynamics in MATLAB and Simulink</h3>
+                <p>My coursework uses an aircraft simulation to study motion about a reference flight condition. The model varies individual inputs to estimate stability derivatives and form a linear model.</p>
+                <ul class="topic-tags" aria-label="Topics"><li>Simulation</li><li>MATLAB</li><li>Numerical Methods</li></ul>
+              </div>
             </li>
-
-            <li class="project-item  active" data-filter-item data-category="applications">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-4.png" alt="brawlhalla" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Brawlhalla</h3>
-
-                <p class="project-category">Applications</p>
-
-              </a>
+            <li class="work-card" data-topics="Aircraft Design|Systems Engineering">
+              <img class="work-cover" src="./assets/images/engineering/electric-aircraft.jpg" alt="" width="512" height="512" loading="lazy">
+              <div class="work-copy">
+                <p class="work-meta">PACE Future Innovators Awards · Finalist, 2023</p>
+                <h3 class="h4">Four-seat electric aircraft</h3>
+                <p>I used PaceAPD to develop a four-seat electric aircraft concept and presented the design to aerospace industry reviewers.</p>
+                <ul class="topic-tags" aria-label="Topics"><li>Aircraft Design</li><li>Systems Engineering</li></ul>
+              </div>
             </li>
-
-            <li class="project-item  active" data-filter-item data-category="web design">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-5.png" alt="dsm." loading="lazy">
-                </figure>
-
-                <h3 class="project-title">DSM.</h3>
-
-                <p class="project-category">Web design</p>
-
-              </a>
+            <li class="work-card" data-topics="Experimental Testing|Analysis">
+              <img class="work-cover" src="./assets/images/engineering/composite-rings.jpg" alt="" width="512" height="512" loading="lazy">
+              <div class="work-copy">
+                <p class="work-meta">University of Rome Tor Vergata · Bachelor’s thesis, 2022</p>
+                <h3 class="h4">Carbon-fibre rings under compression</h3>
+                <p>I manufactured carbon-fibre rings and compression-tested specimens with and without added carbon nanotubes. The reinforced rings showed higher compressive strength in these tests.</p>
+                <ul class="topic-tags" aria-label="Topics"><li>Experimental Testing</li><li>Analysis</li></ul>
+              </div>
             </li>
-
-            <li class="project-item  active" data-filter-item data-category="web design">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-6.png" alt="metaspark" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">MetaSpark</h3>
-
-                <p class="project-category">Web design</p>
-
-              </a>
+            <li class="work-card" data-topics="Aircraft Design|Analysis">
+              <img class="work-cover" src="./assets/images/engineering/wing-comparison.jpg" alt="" width="512" height="512" loading="lazy">
+              <div class="work-copy">
+                <p class="work-meta">Academic project · 2024</p>
+                <h3 class="h4">Aircraft and motorsport wings</h3>
+                <p>I compared wing construction in aeronautics and motorsport, examining how the design of a wing differs between the two applications.</p>
+                <ul class="topic-tags" aria-label="Topics"><li>Aircraft Design</li><li>Analysis</li></ul>
+              </div>
             </li>
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-7.png" alt="summary" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Summary</h3>
-
-                <p class="project-category">Web development</p>
-
-              </a>
+            <li class="work-card" data-topics="Aircraft Design|Engineering Design">
+              <img class="work-cover" src="./assets/images/engineering/landing-gear.jpg" alt="" width="512" height="512" loading="lazy">
+              <div class="work-copy">
+                <p class="work-meta">Engineering prototype · 2017</p>
+                <h3 class="h4">Pneumatic landing gear prototype</h3>
+                <p>I designed and built a working model of a pneumatic landing gear mechanism.</p>
+                <ul class="topic-tags" aria-label="Topics"><li>Aircraft Design</li><li>Engineering Design</li></ul>
+              </div>
             </li>
-
-            <li class="project-item  active" data-filter-item data-category="applications">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-8.jpg" alt="task manager" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Task Manager</h3>
-
-                <p class="project-category">Applications</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-9.png" alt="arrival" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Arrival</h3>
-
-                <p class="project-category">Web development</p>
-
-              </a>
-            </li>
-
           </ul>
-
         </section>
 
       </article>
@@ -989,181 +617,64 @@
           <h2 class="h2 article-title">Blog</h2>
         </header>
 
-        <section class="blog-posts">
+        <ul class="story-grid" aria-label="Blog posts">
+          <li>
+            <button type="button" class="story-card" data-story="manufacturing-reader" aria-haspopup="dialog">
+              <img class="story-thumb" src="./assets/images/engineering/orbital-metal-printing.jpg" alt="" width="360" height="160" loading="lazy">
+              <span class="story-card-copy">
+                <span class="story-topic"><img src="./assets/images/engineering/deposition-icon.png" alt="" width="22" height="22">In-space manufacturing</span>
+                <span class="story-card-title">Would you trust a spare part printed in orbit?</span>
+              </span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="story-card" data-story="hydrogen-reader" aria-haspopup="dialog">
+              <img class="story-thumb" src="./assets/images/engineering/hydrogen-transport.jpg" alt="" width="360" height="160" loading="lazy">
+              <span class="story-card-copy">
+                <span class="story-topic"><span aria-hidden="true" class="hydrogen-symbol">H₂</span>Energy systems</span>
+                <span class="story-card-title">The challenges of hydrogen transport</span>
+              </span>
+            </button>
+          </li>
+        </ul>
 
-          <ul class="blog-posts-list">
+        <dialog class="story-reader" id="manufacturing-reader" aria-labelledby="manufacturing-title">
+          <form method="dialog" class="reader-controls"><button type="submit" class="reader-close" autofocus>Close article</button></form>
+          <div class="story-body">
+            <div class="story-heading">
+              <img src="./assets/images/engineering/deposition-icon.png" alt="" width="44" height="44">
+              <div>
+                <p class="story-topic">In-space manufacturing</p>
+                <h3 class="h3" id="manufacturing-title">Would you trust a spare part printed in orbit?</h3>
+              </div>
+            </div>
+            <p>Imagine a bracket breaks on a spacecraft months from Earth. A replacement might weigh only a few grams, yet the crew could wait months for delivery. If they could make it on board, the harder question would come after printing. How would they know it was safe to install?</p>
+            <p>In August 2024, ESA’s metal 3D printer produced a metal sample aboard the International Space Station. The team planned to bring the samples back to Earth for analysis. That detail matters for a crew far from home. They would need to make the same judgment with the inspection tools they carried.</p>
+            <h4 class="h4">What would the crew need to check?</h4>
+            <p>For a bracket, I’d start with its job. A loose fit in a cable guide might be easy to spot and correct. A hidden flaw near the bolt hole of a load-bearing bracket could be much harder to find. Both parts might look right as they come off the printer, yet each needs a different inspection before use.</p>
+            <p>That’s the trade-off I find interesting as a systems engineer. For one critical bracket, carrying a qualified spare might still be the simplest choice. A printer becomes more attractive when the same machine, feedstock and inspection equipment can cover a whole family of repairs.</p>
+            <p class="story-source">Source · European Space Agency, <cite>First metal part 3D printed in space</cite>, 6 September 2024.</p>
+          </div>
+        </dialog>
 
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-1.jpg" alt="Design conferences in 2022" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Design conferences in 2022</h3>
-
-                  <p class="blog-text">
-                    Veritatis et quasi architecto beatae vitae dicta sunt, explicabo.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-2.jpg" alt="Best fonts every designer" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Best fonts every designer</h3>
-
-                  <p class="blog-text">
-                    Sed ut perspiciatis, nam libero tempore, cum soluta nobis est eligendi.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-3.jpg" alt="Design digest #80" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Design digest #80</h3>
-
-                  <p class="blog-text">
-                    Excepteur sint occaecat cupidatat no proident, quis nostrum exercitationem ullam corporis suscipit.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-4.jpg" alt="UI interactions of the week" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">UI interactions of the week</h3>
-
-                  <p class="blog-text">
-                    Enim ad minim veniam, consectetur adipiscing elit, quis nostrud exercitation ullamco laboris nisi.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-5.jpg" alt="The forgotten art of spacing" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">The forgotten art of spacing</h3>
-
-                  <p class="blog-text">
-                    Maxime placeat, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-6.jpg" alt="Design digest #79" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Design digest #79</h3>
-
-                  <p class="blog-text">
-                    Optio cumque nihil impedit uo minus quod maxime placeat, velit esse cillum.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-          </ul>
-
-        </section>
+        <dialog class="story-reader" id="hydrogen-reader" aria-labelledby="hydrogen-title">
+          <form method="dialog" class="reader-controls"><button type="submit" class="reader-close" autofocus>Close article</button></form>
+          <div class="story-body">
+            <div class="story-heading">
+              <div>
+                <p class="story-topic">Energy systems</p>
+                <h3 class="h3" id="hydrogen-title">The challenges of hydrogen transport</h3>
+              </div>
+            </div>
+            <p>A truck carrying hydrogen can run out of room long before it reaches its weight limit. At ordinary pressure, the gas takes up so much space that the first engineering decision is how to fit a useful delivery on board.</p>
+            <h4 class="h4">How much can one truck deliver?</h4>
+            <p>A tube trailer carries compressed gas in long pressure vessels. Compression saves space, but those vessels add weight. A liquid tanker can carry more hydrogen per trip. To get that advantage, the supplier must first cool the hydrogen to about −253 °C and keep it cold in transit. Even an insulated tank admits some heat, which causes some liquid to evaporate.</p>
+            <h4 class="h4">How often is the route used?</h4>
+            <p>Consider a depot that needs one delivery a week and a factory that draws hydrogen around the clock. Trucks can adjust to the depot’s orders. For the factory, a pipeline could avoid repeated trips, provided the steady demand justifies construction. The choice of pipe also matters because hydrogen can make some steels and welds more susceptible to cracking.</p>
+            <p>I’d compare the options per kilogram delivered to the user at the pressure and temperature they need. That puts compression, refrigeration, the number of journeys and the final handover into the same calculation.</p>
+            <p class="story-source">Sources · U.S. Department of Energy, <cite>Gaseous Hydrogen Delivery</cite>, <cite>Liquid Hydrogen Delivery</cite> and <cite>Hydrogen Pipelines</cite>.</p>
+          </div>
+        </dialog>
 
       </article>
 
@@ -1192,7 +703,7 @@
 
         <section class="contact-form">
 
-          <h3 class="h3 form-title">Contact Form</h3>
+          <h3 class="h3 form-title" id="contact-form-title" tabindex="-1">Contact Form</h3>
 
           <form action="https://api.web3forms.com/submit" method="POST" class="form" data-form>
 
